@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkinLense_AI UI Wireframes</title>
+    <style>
+        /* Global Wireframe Styles */
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            margin-top: 0;
+        }
+
+        .screen-container {
+            background: #ffffff;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .screen-title {
+            background: #e9ecef;
+            padding: 10px 15px;
+            margin: -20px -20px 20px -20px;
+            border-bottom: 2px solid #ccc;
+            border-top-left-radius: 6px;
+            border-top-right-radius: 6px;
+            font-weight: bold;
+        }
+
+        /* Header Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .nav-links button {
+            margin-left: 8px;
+            padding: 6px 12px;
+            border: 1px solid #aaa;
+            background: #fff;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .nav-links button.active {
+            background: #007bff;
+            color: #fff;
+            border-color: #007bff;
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        /* Standard Placeholders */
+        .placeholder-box {
+            border: 2px dashed #aaa;
+            background: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            border-radius: 4px;
+            color: #666;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 4px;
+            background: #fff;
+        }
+
+        /* Form Inputs & Buttons */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+        }
+
+        .btn-block {
+            width: 100%;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #f1f3f5;
+        }
+
+        /* Progress & Metrics */
+        .metric-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            background: #f8f9fa;
+        }
+
+        .metric-value {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SCREEN 1: AI SCANNER / DIAGNOSTICS INPUT -->
+    <div class="screen-container">
+        <div class="screen-title">Screen 1: AI Scanner & Detection Analysis[cite: 1]</div>
+
+        <div class="navbar">
+            <div class="logo">SkinLense_AI | Medical Diagnostics</div>
+            <div class="nav-links">
+                <button class="active">AI Scanner</button>
+                <button>Admin Dashboard</button>
+            </div>
+        </div>
+
+        <h2>Scan or Upload Skin Disease Image[cite: 1]</h2>
+
+        <div class="grid-2">
+            <!-- Image Upload Area -->
+            <div>
+                <div class="placeholder-box">
+                    <p><strong>Drag & Drop Skin Photo Here</strong></p>
+                    <p>or</p>
+                    <button class="btn btn-secondary">Open Live Camera</button>
+                </div>
+                <div style="margin-top: 10px; display: flex; gap: 10px;">
+                    <button class="btn" style="flex: 1;">Apply AI Analysis</button>
+                    <button class="btn btn-secondary" style="flex: 1;">Rescan / Upload Photo</button>
+                </div>
+            </div>
+
+            <!-- Detection Results Panel -->
+            <div class="card">
+                <h3>SkinLense AI Annotated Lesion[cite: 1]</h3>
+                <div class="placeholder-box" style="min-height: 120px;">[ Image Preview with Bounding Box ]</div>
+
+                <div style="margin-top: 15px;">
+                    <h4>PRIMARY DETECTED CATEGORY: <span style="color:#007bff;">Atopic Dermatitis</span>[cite: 1]</h4>
+                    <p><strong>Detection Confidence:</strong> 99.25%[cite: 1]</p>
+
+                    <label>Probability Distribution:</label>
+                    <ul>
+                        <li>Atopic Dermatitis: 99.25%[cite: 1]</li>
+                        <li>Warts / Viral Infections: 0.40%[cite: 1]</li>
+                        <li>Psoriasis / Lichen Planus: 0.15%[cite: 1]</li>
+                        <li>Basal Cell Carcinoma: 0.10%[cite: 1]</li>
+                    </ul>
+
+                    <div
+                        style="background: #fff3cd; padding: 10px; border: 1px solid #ffeeba; border-radius: 4px; margin-top: 10px;">
+                        ⚠️ <strong>Human Verification Required</strong>[cite: 1]
+                    </div>
+
+                    <button class="btn btn-block" style="margin-top: 15px;">Proceed to Human Verification & Diagnostic
+                        Form[cite: 1]</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 2: HUMAN VERIFICATION & LOCATION FORM -->
+    <div class="screen-container">
+        <div class="screen-title">Screen 2: Verify Detection & Location Form[cite: 1]</div>
+
+        <div class="navbar">
+            <div class="logo">SkinLense_AI | Medical Diagnostics</div>
+            <div class="nav-links">
+                <button class="active">AI Scanner</button>
+                <button>Admin Dashboard</button>
+            </div>
+        </div>
+
+        <h2>Verify Detection & Enter Location Information[cite: 1]</h2>
+
+        <div class="grid-2">
+            <div>
+                <div class="form-group">
+                    <label>User Email / Address / Identity Tracking[cite: 1]</label>
+                    <input type="text" placeholder="user@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm Disease Category[cite: 1]</label>
+                    <select>
+                        <option>Atopic Dermatitis</option>
+                        <option>Psoriasis</option>
+                        <option>Basal Cell Carcinoma</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Affected Body Location[cite: 1]</label>
+                    <input type="text" placeholder="e.g., Back, Arm, Face">
+                </div>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label>Severity Level[cite: 1]</label>
+                        <select>
+                            <option>Mild</option>
+                            <option selected>Moderate</option>
+                            <option>Severe</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Patient Age[cite: 1]</label>
+                        <input type="number" value="38">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Describe Key Symptoms[cite: 1]</label>
+                    <textarea rows="3" placeholder="Scaling erythematous patch with itching..."></textarea>
+                </div>
+
+                <div style="display: flex; gap: 10px;">
+                    <button class="btn btn-secondary">Back</button>
+                    <button class="btn" style="flex: 1;">Generate Comprehensive Treatment & Products Report[cite:
+                        1]</button>
+                </div>
+            </div>
+
+            <div>
+                <div class="placeholder-box" style="height: 100%;">
+                    [ Annotated Medical Image Reference ][cite: 1]
+                    <p>Confidence: 99.25%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 3: DIAGNOSTIC REPORT -->
+    <div class="screen-container">
+        <div class="screen-title">Screen 3: Comprehensive Diagnostic Report[cite: 1]</div>
+
+        <div class="navbar">
+            <div class="logo">SkinLense_AI | Diagnostic Report</div>
+            <div class="nav-links">
+                <button class="btn">Start New Skin Scan</button>
+                <button class="btn btn-secondary">Print / Save Report[cite: 1]</button>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 20px;">
+            <h3>1. Initial Vision Detection & Human Verification[cite: 1]</h3>
+            <div class="grid-3">
+                <div><strong>Category:</strong> Atopic Dermatitis[cite: 1]</div>
+                <div><strong>Confidence:</strong> 99.25%[cite: 1]</div>
+                <div><strong>Age / Severity:</strong> 38 yrs / Moderate[cite: 1]</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 20px;">
+            <h3>2. Treatment AI Model Diagnosis & Therapeutic Plan[cite: 1]</h3>
+            <p><strong>Diagnosis:</strong> Subacute Atopic Dermatitis[cite: 1]</p>
+            <p><strong>Therapeutic Plan:</strong> Intensive Emollient & Wet Wrap Therapy[cite: 1]</p>
+            <p><strong>Key Ingredients:</strong> Ceramides, Cholesterol, Free Fatty Acids[cite: 1]</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Products Model Recommended Dermatology Market Products[cite: 1]</h3>
+            <div class="grid-3" style="margin-top: 15px;">
+                <div class="card">
+                    <div class="placeholder-box" style="min-height: 80px;">[ Product Image ]</div>
+                    <h4>CeraVe Healing Ointment[cite: 1]</h4>
+                    <p><small>Active: Petrolatum</small></p>
+                    <p><small>Form: Ointment (45g)</small></p>
+                </div>
+                <div class="card">
+                    <div class="placeholder-box" style="min-height: 80px;">[ Product Image ]</div>
+                    <h4>CeraVe Healing Ointment</h4>
+                    <p><small>Active: Petrolatum</small></p>
+                    <p><small>Form: Tube (30g)</small></p>
+                </div>
+                <div class="card">
+                    <div class="placeholder-box" style="min-height: 80px;">[ Product Image ]</div>
+                    <h4>Opzelura Cream 1.5%[cite: 1]</h4>
+                    <p><small>Active: Ruxolitinib</small></p>
+                    <p><small>Form: Topical Cream</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 4: ADMIN SECURITY PORTAL (LOGIN / SIGNUP) -->
+    <div class="screen-container">
+        <div class="screen-title">Screen 4: Admin Security Portal[cite: 1]</div>
+
+        <div style="max-width: 450px; margin: 0 auto;" class="card">
+            <h3 style="text-align: center;">Admin Security Portal[cite: 1]</h3>
+
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <button class="btn btn-block">Admin Login[cite: 1]</button>
+                <button class="btn btn-secondary btn-block">Admin Signup[cite: 1]</button>
+            </div>
+
+            <div class="form-group">
+                <label>Username or Email[cite: 1]</label>
+                <input type="text" placeholder="admin@skinlense.ai">
+            </div>
+
+            <div class="form-group">
+                <label>Password (Encrypted)[cite: 1]</label>
+                <input type="password" value="********">
+            </div>
+
+            <button class="btn btn-block">Login to Admin Dashboard[cite: 1]</button>
+
+            <div style="margin-top: 15px; background: #f8f9fa; padding: 10px; border-radius: 4px; font-size: 0.85rem;">
+                <p style="margin: 0;"><strong>Default Seed Admin Credentials:</strong>[cite: 1]</p>
+                <code>Username: admin | Password: admin123</code>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 5: ADMIN DASHBOARD -->
+    <div class="screen-container">
+        <div class="screen-title">Screen 5: Admin Dashboard[cite: 1]</div>
+
+        <div class="navbar">
+            <div class="logo">SkinLense_AI | Admin Dashboard[cite: 1]</div>
+            <div class="nav-links">
+                <button>Scanner Log</button>
+                <button class="active">Metrics</button>
+                <button>Logout</button>
+            </div>
+        </div>
+
+        <!-- Metrics Summary -->
+        <div class="grid-4" style="margin-bottom: 20px;">
+            <div class="metric-card">
+                <div>TOTAL DETECTIONS[cite: 1]</div>
+                <div class="metric-value">6</div>
+            </div>
+            <div class="metric-card">
+                <div>SYSTEM CONFIDENCE[cite: 1]</div>
+                <div class="metric-value">96.4%</div>
+            </div>
+            <div class="metric-card">
+                <div>MYSQL ACTIVE[cite: 1]</div>
+                <div class="metric-value">OK</div>
+            </div>
+            <div class="metric-card">
+                <div>ACTIVE USERS</div>
+                <div class="metric-value">12</div>
+            </div>
+        </div>
+
+        <!-- Analytics Breakdown Section -->
+        <div class="grid-2" style="margin-bottom: 20px;">
+            <div class="card">
+                <h4>Disease Category Detections Breakdown[cite: 1]</h4>
+                <div class="placeholder-box" style="min-height: 120px;">[ Bar Chart: Atopic Dermatitis, Basal Cell,
+                    Viral, etc. ][cite: 1]</div>
+            </div>
+            <div class="card">
+                <h4>Top Affected Body Locations[cite: 1]</h4>
+                <div class="placeholder-box" style="min-height: 120px;">[ Pie / Horizontal Chart: Back, Hand, Face, Arm
+                    ][cite: 1]</div>
+            </div>
+        </div>
+
+        <!-- User Data Table -->
+        <div class="card">
+            <h4>User Disease Detection Records[cite: 1]</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Scan ID</th>
+                        <th>Symptom Category</th>
+                        <th>Body Location</th>
+                        <th>Diagnosis Details</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1001</td>
+                        <td>Atopic Dermatitis[cite: 1]</td>
+                        <td>Back[cite: 1]</td>
+                        <td>Subacute Atopic Dermatitis[cite: 1]</td>
+                        <td><button class="btn btn-secondary" style="padding: 4px 8px;">View[cite: 1]</button></td>
+                    </tr>
+                    <tr>
+                        <td>#1002</td>
+                        <td>Basal Cell Carcinoma[cite: 1]</td>
+                        <td>Hand[cite: 1]</td>
+                        <td>Superficial Basal Cell[cite: 1]</td>
+                        <td><button class="btn btn-secondary" style="padding: 4px 8px;">View[cite: 1]</button></td>
+                    </tr>
+                    <tr>
+                        <td>#1003</td>
+                        <td>Viral Infection[cite: 1]</td>
+                        <td>Face[cite: 1]</td>
+                        <td>Verruca Vulgaris[cite: 1]</td>
+                        <td><button class="btn btn-secondary" style="padding: 4px 8px;">View[cite: 1]</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+
+</html>

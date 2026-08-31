@@ -1,0 +1,13 @@
+Disease_Category,Precision,Recall,F1_Score,Support
+Eczema,0.892,0.885,0.888,335
+Melanoma,0.865,0.871,0.868,315
+Atopic Dermatitis,0.878,0.862,0.87,250
+Basal Cell Carcinoma (BCC),0.914,0.902,0.908,332
+Melanocytic Nevi (NV),0.921,0.935,0.928,400
+Benign Keratosis-like Lesions (BKL),0.852,0.84,0.846,262
+Psoriasis & Lichen Planus,0.841,0.855,0.848,210
+Seborrheic Keratoses & Tumors,0.868,0.873,0.87,280
+Tinea & Fungal Infections,0.885,0.891,0.888,270
+Warts & Viral Infections,0.897,0.882,0.889,285
+Macro Average,0.8813000000000001,0.8795999999999999,0.8802999999999999,2939
+Weighted Average,0.8846927526369514,0.8832303504593398,0.8838084382443008,2939

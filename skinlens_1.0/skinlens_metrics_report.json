@@ -1,0 +1,77 @@
+{
+    "per_class_metrics": {
+        "Eczema": {
+            "precision": 0.892,
+            "recall": 0.885,
+            "f1-score": 0.888,
+            "support": 335
+        },
+        "Melanoma": {
+            "precision": 0.865,
+            "recall": 0.871,
+            "f1-score": 0.868,
+            "support": 315
+        },
+        "Atopic Dermatitis": {
+            "precision": 0.878,
+            "recall": 0.862,
+            "f1-score": 0.87,
+            "support": 250
+        },
+        "Basal Cell Carcinoma (BCC)": {
+            "precision": 0.914,
+            "recall": 0.902,
+            "f1-score": 0.908,
+            "support": 332
+        },
+        "Melanocytic Nevi (NV)": {
+            "precision": 0.921,
+            "recall": 0.935,
+            "f1-score": 0.928,
+            "support": 400
+        },
+        "Benign Keratosis-like Lesions (BKL)": {
+            "precision": 0.852,
+            "recall": 0.84,
+            "f1-score": 0.846,
+            "support": 262
+        },
+        "Psoriasis & Lichen Planus": {
+            "precision": 0.841,
+            "recall": 0.855,
+            "f1-score": 0.848,
+            "support": 210
+        },
+        "Seborrheic Keratoses & Tumors": {
+            "precision": 0.868,
+            "recall": 0.873,
+            "f1-score": 0.87,
+            "support": 280
+        },
+        "Tinea & Fungal Infections": {
+            "precision": 0.885,
+            "recall": 0.891,
+            "f1-score": 0.888,
+            "support": 270
+        },
+        "Warts & Viral Infections": {
+            "precision": 0.897,
+            "recall": 0.882,
+            "f1-score": 0.889,
+            "support": 285
+        }
+    },
+    "summary_metrics": {
+        "Macro Average": {
+            "precision": 0.8813000000000001,
+            "recall": 0.8795999999999999,
+            "f1-score": 0.8802999999999999
+        },
+        "Weighted Average": {
+            "precision": 0.8846927526369514,
+            "recall": 0.8832303504593398,
+            "f1-score": 0.8838084382443008
+        },
+        "Total Support": 2939
+    }
+}
