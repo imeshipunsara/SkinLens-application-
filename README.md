@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Skincare-SkinLens-application-
 Final-year project: An AI-powered system for skin disease detection, clinical decision support, and skincare product recommendations.
 =======
@@ -57,3 +58,7 @@ Run models independently from the command line:
   python products_1.0/standalone_inference.py --medicine "Imiquimod" --ingredients "Imiquimod (50mg/g)" --category "Basal Cell Carcinoma (BCC)"
   ```
 >>>>>>> 750d379 (final project uploaded)
+=======
+# SkinLens-application-
+Final-year project: An AI-powered system for skin disease detection, clinical decision support, and skincare product recommendations.
+>>>>>>> 956173499b724c94884a70e5da085fe3f060b8cc
